@@ -3,7 +3,7 @@
   <p><strong>Your retro game collection, organized.</strong></p>
   <p>Web and mobile app for retro game collectors — with real market data and rarity info built in.</p>
   <br/>
-  <a href="https://keepr.dev.br"><strong>🌐 keepr.dev.br</strong></a>
+  <a href="[https://keepr.dev.br](https://keepr-puce.vercel.app/)"><strong>🌐 keepr.dev.br</strong></a>
   <br/><br/>
 
   ![Status](https://img.shields.io/badge/status-in%20development-yellow)
